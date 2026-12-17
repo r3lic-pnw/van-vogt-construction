@@ -1,8 +1,9 @@
 import VanVogtIcon from "./VanVogtIcon";
+// import cabinetsTwo from "../../public/cabinets_2.jpg"
 
 export default function Hero() {
   return (
-    <header className="flex flex-col items-center justify-center py-8 text-[#111] dark:text-white">
+    <header className="flex flex-col items-center justify-center py-8 text-[#111] dark:text-white bg-[linear-gradient(rgba(255,255,255,0.5),rgba(255,255,255,0.5)),url('/cabinets_2.jpg')] dark:bg-[linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('/cabinets_2.jpg')] bg-cover bg-center">
       <span>
         <VanVogtIcon className="h-[20vh] w-auto" aria-hidden />
       </span>

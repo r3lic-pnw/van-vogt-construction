@@ -16,16 +16,17 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Van Vogt Custom Construction",
-  description: "Custom construction services for your dream home.",
+  description:
+    "Van Vogt Custom Construction builds decks, stairs, railings, roofs, flooring and custom cabinets in the wider Puget Sound area. Quality craftsmanship, honest pricing. Free estimates.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased md:bg-[url("/background_house.jpg")] bg-cover`}
     >
-      <body className="min-h-full flex flex-col w-full mx-0 md:w-[80vw] md:mx-auto">
+      <body className="min-h-full flex flex-col w-full mx-0 md:w-[70vw] lg:w-[80vw] md:mx-auto">
         <Header />
         {children}
         <Footer />
